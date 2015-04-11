@@ -2,7 +2,7 @@ Welcome to the dronemap wiki!  Here you can find general information and instruc
 
 # What is dronemap?
 
-dronemap is a routing service for drones.  By taking into account environmental obstacles and basic information about a drone, dronemap can find the most efficient path to travel from a specified start location to a specified target location.  This can be useful for traversing mountainous terrain or avoiding inclement weather.
+Dronemap is a routing service for drones.  By taking into account environmental obstacles and basic information about a drone, dronemap can find the most efficient path to travel from a specified start location to a specified target location.  This can be useful for traversing mountainous terrain or avoiding inclement weather.
 
 ## Instructions
 
